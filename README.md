@@ -2,14 +2,15 @@
 
 **AI graduate · Python, applied machine learning, and data analytics**
 
-I build Python applications that connect machine learning models to APIs and turn data into reports people can use.
+I build AI and data projects end to end, from preparing the data and integrating models to designing APIs and building interfaces.
 
 ## Featured work
 
 | Project | What I worked on | Start here |
 | :--- | :--- | :--- |
-| **LuminaRay AI** | Co-developed the FastAPI backend for a chest X-ray research prototype and implemented a model-inference endpoint. The app pairs DenseNet-121 predictions with Grad-CAM++ visual explanations. | [Repository](https://github.com/Assem300/luminaray-ai) |
-| **Walmart Sales Analysis** | Cleaned and analyzed historical retail sales data, wrote up the findings, and built an interactive Streamlit dashboard. | [Report](https://github.com/Assem300/data-analysis-walmart/blob/main/Walmart_Sales_Analytics_Report.pdf) · [Notebook](https://github.com/Assem300/data-analysis-walmart/blob/main/as3_updated.ipynb) · [Dashboard code](https://github.com/Assem300/data-analysis-walmart/blob/main/streamlit_app.py) |
+| **LuminaRay AI** | Built this chest X-ray research prototype end to end, including model integration, FastAPI, the web dashboard, and PDF reports. | [Repository](https://github.com/Assem300/luminaray-ai) |
+| **Walmart Sales Analysis** | Built the complete analytics workflow: cleaned the retail data, analyzed sales, wrote the report, and built the Streamlit dashboard. | [Report](https://github.com/Assem300/data-analysis-walmart/blob/main/Walmart_Sales_Analytics_Report.pdf) · [Notebook](https://github.com/Assem300/data-analysis-walmart/blob/main/as3_updated.ipynb) · [Dashboard code](https://github.com/Assem300/data-analysis-walmart/blob/main/streamlit_app.py) |
+| **Portfolio RAG Assistant** | A local question-answering demo for these two projects. It retrieves source passages, shows citations, and abstains when it cannot find evidence. Includes an optional Ollama mode and 10 smoke cases. | [Code and quickstart](https://github.com/Assem300/portfolio-rag-assistant) |
 
 *LuminaRay is a graduation research prototype, not a clinically validated diagnostic tool.*
 
